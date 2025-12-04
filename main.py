@@ -1,5 +1,7 @@
 import requests
 
+
+
 class WeatherClient:
 
     def __init__(self, api_key):
