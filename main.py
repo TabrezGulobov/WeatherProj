@@ -1,5 +1,8 @@
 import requests
+from dotenv import  load_dotenv
+import os
 
+load_dotenv()
 
 class WeatherData:
     def __init__(self, city_name, temperature, description):
@@ -64,7 +67,7 @@ class WeatherApp:
                 print(f"{city_ru}: ошибка получения данных")
 
 
-api_key = "8c506fde39834acc91dddef471571077"
+api_key = os.getenv("API_KEY")
 
 client = Client(api_key)
 app = WeatherApp(client)
